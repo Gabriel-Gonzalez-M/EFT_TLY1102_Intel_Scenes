@@ -1,0 +1,6 @@
+# Excluir modelo pesado (>100 MB en GitHub) y datos crudos
+models/mlp_base.keras
+data/seg_train/
+data/seg_test/
+data/seg_pred/
+.ipynb_checkpoints/
