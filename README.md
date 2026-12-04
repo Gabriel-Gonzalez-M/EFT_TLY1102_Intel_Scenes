@@ -3,6 +3,7 @@
 **Asignatura:** Técnicas Avanzadas de Machine Learning I (`TLY1102`)  
 **Autores:** Gabriel González, Sebastián Cornejo   
 **Metodología:** CRISP-DM  
+**Video de presentación:** [Ver presentación en YouTube](https://youtu.be/4Umxy8TUADI)
 
 ---
 
